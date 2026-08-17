@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - To-Do List</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Iniciar Sesión</h1>
+
+        <div class="input-group-vertical">
+            <input type="text" id="username" placeholder="Usuario" maxlength="20">
+            <input type="password" id="password" placeholder="Contraseña" maxlength="20">
+            <button id="loginBtn" onclick="login()">Entrar</button>
+        </div>
+
+        <p id="errorMsg" class="error-msg"></p>
+
+        <p class="hint">Usuario: <b>sulibeth</b> &nbsp; Password: <b>20250010</b></p>
+    </div>
+
+    <script src="js/auth.js"></script>
+</body>
+</html>
